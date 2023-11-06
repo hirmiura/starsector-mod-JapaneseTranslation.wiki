@@ -1,6 +1,12 @@
 Welcome to the starsector-mod-JapaneseTranslation wiki!
 
+# [[翻訳ルール]]
+
+翻訳ルールについての雑多な情報
+
 # [[翻訳リソース]]
+
+辞書/機械翻訳やアプリ等へのリンクなど
 
 # Ruleスクリプト(rules.csv)の仕様
 
